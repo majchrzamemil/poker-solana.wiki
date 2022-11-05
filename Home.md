@@ -1,0 +1,4 @@
+# Welcome to the poker-solana wiki!
+Initial example sequence diagram for 2 clients and one room:
+https://swimlanes.io/#pVNBjtswDLzrFTzkkADZQ3wMsAss2gcUSIseikJgbLrWWqYCiW6a3y+VOLabBm0XC+hEzQxnKEqceNrCp9BShF3wyAj0C7uDJ0glMUYXjDHPpYS4gYcn+OAdsWy2UEZCIUCu4CU4BqYj/MCOzIDI4LPsCI0hdMuycQcrwfapshHFhZUxl+4Pc/WMta5af0uh0ya9NCCK4u/mqj/J7/uTdby8UiC3SCvDQTTZKfRqjSqlgzSOW8B96AWacMylDlvSwEKR0YNE5FSrl6PThlkwrTMrgZ46RKj7KI3e/0Tvquye1+c6ZzW9IGV6D3vSyoU/hRuzYVVFSilPIRGrYcCuU0821PbL7uPn+bi/oveUSaO1xWJhhupsxOM1zpVywptug3gxvWWxvfuAxT8HfBut+I9oU/NLhuJusuIdyTbzNaodu9T8tpeTciLR5V9yzKLnTBbFnm0PUVeD3/ms/pQs3iY5jO1xfFzIPP1GJfqy9/pTqtxE1zEJlu0tvPg7/BU=
+![swimlanes-6a229138a96ed306b42c921dcf027acc](https://user-images.githubusercontent.com/17731933/200120534-ad019870-3c8f-4bfc-b500-df8a92c8d795.png)
